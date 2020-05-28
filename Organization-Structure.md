@@ -15,3 +15,6 @@ Responsible for working on the uMigrate API. The API is made using Django and is
 
 ### Cloud-Ops
 Responsible for working on the uMigrate cloud infrastructure. This includes the Azure Build/Release Pipelines, PostgreSQL database, secret manager, infrastructure dashboards, and email server. CI/CD pipelines are written using YAML, while SSH tasks are executed using Bash Scripts.
+
+## Team Leads
+A Team Lead is responsible for guiding the team towards success. This includes moderating team meetings, leading discussions, and assisting members with their tasks by finding resources, helping with debugging, and reviewing code. The team lead can also work on writing code along with the other developers, but is not required to do heavy coding and should prioritize supporting their team members.
