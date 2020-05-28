@@ -1,0 +1,14 @@
+## Development Teams
+Development teams are responsible for working on projects created by the product design team. Responsibilities include taking on weekly tasks, writing clean and optimized code, reviewing pull requests, participating in team meetings. Organization members can rotate teams weekly, monthly, or by term if they wish.
+
+### Website
+Responsible for working on the uMigrate website. The website is made using React and is written in JavaScript.
+
+### Mobile
+Responsible for working on the uMigrate mobile app. The mobile app is made using React Native and is written in JavaScript. The app supports both iOS and Android devices.
+
+### API
+Responsible for working on the uMigrate API. The API is made using Django and is written in Python.
+
+### Cloud-Ops
+Responsible for working on the uMigrate cloud infrastructure. This includes the Azure Build/Release Pipelines, PostgreSQL database, secret manager, and email server.
