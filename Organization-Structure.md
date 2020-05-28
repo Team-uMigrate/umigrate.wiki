@@ -11,4 +11,4 @@ Responsible for working on the uMigrate mobile app. The mobile app is made using
 Responsible for working on the uMigrate API. The API is made using Django and is written in Python.
 
 ### Cloud-Ops
-Responsible for working on the uMigrate cloud infrastructure. This includes the Azure Build/Release Pipelines, PostgreSQL database, secret manager, infrastructure dashboards, and email server.
+Responsible for working on the uMigrate cloud infrastructure. This includes the Azure Build/Release Pipelines, PostgreSQL database, secret manager, infrastructure dashboards, and email server. CI/CD pipelines are written using YAML, while SSH tasks are executed using Bash Scripts.
