@@ -1,3 +1,6 @@
+## Product Design Team
+Responsible for creating projects for development teams to work on. The projects created must bring value to both the organization and the users. When creating projects, project designers must follow the engineering design process up to but not including the build stage.
+
 ## Development Teams
 Development teams are responsible for working on projects created by the product design team. Responsibilities include taking on weekly tasks, writing clean and optimized code, reviewing pull requests, participating in team meetings. Organization members can rotate teams weekly, monthly, or by term if they wish.
 
