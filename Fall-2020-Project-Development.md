@@ -22,3 +22,6 @@ Users should be able to connect their LinkedIn account to their uMigrate account
 ## Monitoring, Logging, and Metrics (API, Cloud-Ops)
 In order to keep the health of the uMigrate infrastructure in top shape, we need to ensure that it is running well at all times. Specifically, this means monitoring the CPU and networking usage of the uMigrate server, finding how many requests are being made to the server, identifying when the server is down so we can respond promptly, and API error logging. We will be using a tool called Sentry for creating dashboards for us to use to monitor the performance metrics and logs of the server. For information on how to use Sentry, check out https://sentry.io/welcome/.
 
+## Administrative Page (Back-End, Cloud-Ops)
+We need to create a page only for uMigrate adminstrators to perform administrative tasks like clearing and modifying existing resources. This will help the customer support team deal with any issues with a user's profile or posts they've made.
+
