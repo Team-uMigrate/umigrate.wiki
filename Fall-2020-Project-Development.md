@@ -34,3 +34,5 @@ We should write up a security policy on GitHub for clear instructions on how use
 ## Database Back-up and snapshots (Cloud-Ops)
 In order to preserve the database stored in the event of a server deallocation, we need to create snapshots of the database for a newly allocated server so we can restore the data. For information on how to create database back-ups on PostgreSQL, check out https://www.postgresql.org/docs/9.1/backup.html.
 
+## Blue Green Deployment
+In order to minimize the amount of downtime for the users whenever we are deploying an update to the server configuration, we want to implement blue-green deployment. This means that if we need to update the server, we can create a new server, configure it, transfer data from the database to the new server, and then switch the network traffic onto the new server. The original server can then be deallocated or used for development. For information on blue-green deployment, check out https://www.sumologic.com/glossary/blue-green-deployment/.
