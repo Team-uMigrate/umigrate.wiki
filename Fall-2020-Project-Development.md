@@ -7,7 +7,7 @@ In order to improve communication between users, we want to add the ability for 
 ## Coffee Talks
 Dharini will fill this out
 
-## Maps integration (Website and Mobile)
+## Maps Integration (Website and Mobile)
 Whenever a user views an event post that has a specific location, we want to show a map view of the location so it is easier for the user to know how to get there. Additionally, we want to have a built-in navigation using the client's location data to give directions on how to get to the event location. Similarly, for housing listings, we want to show a map view of the location where the housing is located. While Google Maps API is a reputable tool, it is quite costly. For alternatives, check out https://nordicapis.com/5-powerful-alternatives-to-google-maps-api/.
 
 ## Validating addresses (API)
@@ -16,6 +16,9 @@ Whenever a user is sending an addressing in a POST request, we need to validate 
 ## Reporting (Mobile, Website, API, Cloud-Ops)
 Users should be able to report other users who are making unacceptable posts or comments through the website or mobile app. When reporting a user, an email should be sent to the support team's email for them to deal with the issue. When designing the reporting feature, the API must have endpoints for creating and retrieving report objects located in the database. Report objects can be deleted only by a member of the support team.
 
-## LinkedIn integration (Mobile and Website)
+## LinkedIn Integration (Mobile and Website)
 Users should be able to connect their LinkedIn account to their uMigrate account in order to improve the professional networking experience that uMigrate has to offer. We can use the LinkedIn API to allow users to connect with other users on LinkedIn all through the uMigrate website or mobile app. We will need a page dedicated for signing in and setting up LinkedIn integration. For more information on how to use the LinkedIn API, please check out https://developer.linkedin.com/docs/rest-api.
+
+## Monitoring, Logging, and Metrics (API, Cloud-Ops)
+In order to keep the health of the uMigrate infrastructure in top shape, we need to ensure that it is running well at all times. Specifically, this means monitoring the CPU and networking usage of the uMigrate server, finding how many requests are being made to the server, identifying when the server is down so we can respond promptly, and API error logging. We will be using a tool called Sentry for creating dashboards for us to use to monitor the performance metrics and logs of the server. For information on how to use Sentry, check out https://sentry.io/welcome/.
 
