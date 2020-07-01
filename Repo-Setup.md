@@ -1,5 +1,5 @@
 # Summary
-This document is for setting up the uMigrate git repository on your local machine for development and testing.
+This document is for setting up the uMigrate repository on your local machine for development and testing.
 
 # Applications to Install
 In order to work on the uMigrate project, you will need to install the following applications:
