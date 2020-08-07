@@ -23,3 +23,6 @@ Once you have installed the appropriate version of python and the repo has been 
 
 
 # Website Setup
+1. Using VS Code, open the folder 'umigrate/website/src' instead of opening the top-level folder 'umigrate'.
+2. Open up the VS Code Terminal and select the shell of your choice.
+3. To install the node modules listed in the package.json, run the command ```npm i``` in your terminal.
