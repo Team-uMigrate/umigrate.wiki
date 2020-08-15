@@ -4,6 +4,8 @@ This document will explain how the Django API works and how it is used in the uM
 # Opening the API source code
 When opening the API source code, ensure you are opening the 'umigrate/api/src' folder instead of the top-level folder of the project. This will prevent any reference issues in your IDE/text-editor. Also, whenever running any command in your terminal for the API, ensure that your virtual environment is activated. It usually will be activated if you opened the project in VS Code (you will see the word '(env)' to the left of the command line in the terminal). If it is not activated, you can activate it by running the command ```.\env\Scripts\activate``` for Windows command prompt or ```source bin\activate``` in a Linux, Mac, or any Bash terminal. Follow this link for more information on getting a virtual environment running: https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/26/python-virtual-env/.
 
+Then, use `pip install -r requirements.txt` inside the virtual environment to install the required dependencies for the api.
+
 # Creating the datebase
 When working locally, the API will use a SQLite Database, which is a .sqlite3 file located in your project. To create this file, you can run the command ```python manage.py migrate``` in your terminal. You will see the file 'db.sqlite3' created and will be a sibling file to 'manage.py'. You can delete the db.sqlite3 file to erase the database, and can always create the file again by running the command once more.
 
