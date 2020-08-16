@@ -4,6 +4,9 @@ This document covers details on how the uMigrate project will be improved over t
 ## Coffee Talks
 Dharini will fill this out
 
+## LinkedIn Learning integration
+Dharini will fill this out
+
 ## Video Calls (Website and Mobile)
 In order to improve communication between users, we want to add the ability for users to have video calls on the mobile app and website. We can use a technology called WebRTC (Real Time Communication) to implement live video chats between 2 or more clients. Our end-goal is to have built-in support for video chats on the messaging page for both the mobile app and website. More information on how to use WebRTC can be found at https://webrtc.org/.
 
