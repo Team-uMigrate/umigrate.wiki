@@ -7,8 +7,12 @@ Dharini will fill this out
 # LinkedIn learning integration
 Dharini will fill this out
 
-# Event finder
-Will help a user find events in their area posted by other students. This will be helpful for students to find events such as hackathons if they missed the event post in the community page.
-
 # Team finder
-A place where members who are thinking about forming a team to either work on a project or participate in a competition. They can make a "Looking for teammates" post and specify any details regarding the project/competition they want members for. Other students can search for these posts and contact the post owner through our built in messaging page.
+* Allows users to find team members to participate in an event, such as a hackathon or engineering competition
+* Can also allow users to find team members to work on a group project with
+* A user can make a post looking for teammates, and other users can see the post and contact the user through the messaging page
+* Users can also filter posts by their type (e.g. hackathon)
+
+# Roommate finder
+* Allows users to find roommates with other university students in their region
+* Users can fill out a form about their living habits, and they will be given suggestions of other potential roommates who have similar habits as them
