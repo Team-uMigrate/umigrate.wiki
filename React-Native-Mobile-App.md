@@ -1,2 +1,1 @@
-# Summary
-The React Native mobile app for uMigrate.
+This document will explain how the React Native Mobile App works and is used in the uMigrate project.
