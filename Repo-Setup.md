@@ -10,7 +10,7 @@ In order to work on the uMigrate project, you will need to install the following
 5. Visual Studio Code (optional but recommended): You are free to use any IDE of your choice, but this repo setup will use VS Code for it's simplicity. Find the version to download for your OS [here](https://code.visualstudio.com/)
 
 # Clone the repo
-Open VS Code in a new window and press the 'clone repository' button. If you do not see it, you can press ctrl-shift-p and type in 'clone' and you will see the Git Clone command. You will want to press the 'Clone from GitHub' button, which will ask you to connect VS Code to GitHub if you have not done so before. Follow the instructions presented to you. Once VS Code is connected to GitHub search for the 'Team-uMigrate/umigrate' repo and clone it to the folder of your choice. All of the source code from the repo will be downloaded to that folder. You may be prompted to open the folder, but you should not do it because you will open the project in the top-level (you will see why later we don't want to do this).
+Open VS Code in a new window and press the 'clone repository' button. If you do not see it, you can press ctrl-shift-p and type in 'clone' and you will see the Git Clone command. You will want to press the 'Clone from GitHub' button, which will ask you to connect VS Code to GitHub if you have not done so before. Follow the instructions presented to you. Once VS Code is connected to GitHub search for the 'Team-uMigrate/umigrate' repo and clone it to the folder of your choice. All of the source code from the repo will be downloaded to that folder. You may be prompted to open the folder, but you should not do it because you will open the project in the top-level directory, which is not desirable.
 
 # API Setup
 Once you have installed the appropriate version of python and the repo has been cloned to your local machine, follow these steps to configure the API.
@@ -24,5 +24,11 @@ Once you have installed the appropriate version of python and the repo has been 
 
 # Website Setup
 1. Using VS Code, open the folder 'umigrate/website/src' instead of opening the top-level folder 'umigrate'.
+2. Open up the VS Code Terminal and select the shell of your choice.
+3. To install the node modules listed in the package.json, run the command ```npm i``` in your terminal.
+
+
+# Mobile Setup
+1. Using VS Code, open the folder 'umigrate/mobile/src' instead of opening the top-level folder 'umigrate'.
 2. Open up the VS Code Terminal and select the shell of your choice.
 3. To install the node modules listed in the package.json, run the command ```npm i``` in your terminal.
