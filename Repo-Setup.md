@@ -16,7 +16,7 @@ Open VS Code in a new window and press the 'clone repository' button. If you do 
 Once you have installed the appropriate version of python and the repo has been cloned to your local machine, follow these steps to configure the API.
 1. Using VS Code, open the folder 'umigrate/api/src' instead of opening the top-level folder 'umigrate'.
 2. Open up the VS Code Terminal and select the shell of your choice.
-3. To create a python virtual environment to maintain all of the packages you need to run the API, run the command ```py -3.6 -m venv env``` in your terminal if using cmd prompt, or ```python3.6 -m venv env``` if using Linux, Mac, or any Bash terminal. You can replace the '3.6' with '3.7' if you are using python 3.7.
+3. To create a python virtual environment to maintain all of the packages you need to run the API, run the command ```py -3.6 -m venv env``` in your terminal if using Windows, or ```python3.6 -m venv env``` if using Linux or Mac. You can replace the '3.6' with '3.7' if you are using python 3.7.
 4. If prompted to select the created virtual environment as your python interpreter for this project, select it. If not prompted, you can press ctrl-shift-p and type 'interpreter' and select the interpreter that has the word 'env' in it.
 5. Close the terminal and open it back up. Your virtual environment will be activated if you see (env) on the left of the command line.
 6. To install all of the python packages specified in the requirements.txt to your virtual environment, run the command ```pip install -r requirements.txt``` in your terminal.
