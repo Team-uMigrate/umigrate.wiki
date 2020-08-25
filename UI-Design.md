@@ -1,3 +1,2 @@
-# Website
-- Sold vs Unsold status for ads
-- Potential buyers for ads
+# Summary
+This document is to show pictures of the mobile app and website prototypes built using Framer.
