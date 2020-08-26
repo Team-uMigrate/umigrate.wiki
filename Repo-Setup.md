@@ -29,4 +29,6 @@ Once you have installed the appropriate version of python and the repo has been 
 # Mobile Setup
 1. Using VS Code, open the folder 'umigrate/mobile/src' instead of opening the top-level folder 'umigrate'.
 2. Open up the VS Code Terminal and select the shell of your choice.
-3. To install the node modules listed in the package.json, run the command `npm i` in your terminal.
+3. Sign up for Expo.io [here](https://expo.io/signup) in order to get access to Expo servers for local testing.
+4. To install the expo-cli, run the command `npm i expo-cli -g` in your terminal.
+5. To install the node modules listed in the package.json, run the command `npm i` in your terminal.
