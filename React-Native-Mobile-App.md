@@ -13,7 +13,7 @@ To update the node modules, run the command `npm i` in your terminal to install 
 # Running the mobile app
 To run the mobile app on your phone, run the command `npm start` in your terminal. This will create a development server on your computer, and will generate a QR code shown in your terminal. Scan the QR code with the camera in the Expo Client app, and the app will be loaded onto your phone and will begin to run. Saving any changes to the source code while the development server is running will cause the app to reload with the new changes.
 
-# Connecting the website to the API
+# Connecting the mobile app to the API
 It is preferred that for local development, you use the API running locally for accessing data that will be utilized by the mobile app. When running the mobile app, it will connect to the API located at localhost:8000. You can run the API in another terminal while the mobile app is running. Please read and follow the instructions in [Django API](https://github.com/Team-uMigrate/umigrate/wiki/Django-API) to get the API running locally.
 
 # React-Native
