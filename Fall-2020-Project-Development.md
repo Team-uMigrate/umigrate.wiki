@@ -21,6 +21,7 @@ Users should be able to report other users who are making unacceptable posts or 
 
 ## Validating addresses (API)
 Whenever the website or mobile app sends a POST request to create an event or housing post, we need to validate that the address provided is correct (If no address is provided, then we can skip it). This will include checking that the combination of the street number, street, city, division, and country do exist. We can do this by using a map API and checking if it can find the address specified in the POST request. If the address is incorrect, we can return an error message in the response. For information on possible map APIs, check out https://nordicapis.com/5-powerful-alternatives-to-google-maps-api/.
+
 ## Administrative Page (API)
 We need to override Django's built in Admin page so we can perform administrative tasks like clearing and modifying existing resources, viewing reported users, and sending out emails to users, and more, all through the webpage. We will need to create custom views for executing these administrative tasks while keeping the current views from the Django Admin page. For more information on the Django Admin page, check out https://docs.djangoproject.com/en/3.1/ref/contrib/admin/.
 
