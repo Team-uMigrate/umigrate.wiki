@@ -15,6 +15,7 @@ On a user profile, we should give users the ability to checkout and share the jo
 
 ## Video Calls (Mobile and Website)
 In order to improve communication between users, we want to add the ability for users to have video calls on the mobile app and website. We can use a technology called WebRTC (Real Time Communication) to implement live video chats between 2 or more clients. Our end-goal is to have built-in support for video chats on the messaging page for both the mobile app and website. Collaboration with the API team may be required in order to transfer information between users in order to start the video chat (most likely the public IP addresses). More information on how to use WebRTC can be found at https://webrtc.org/.
+* Dependent on the 85% completion of the messaging page
 
 ## Reporting Users (Mobile, Website and API)
 Users should be able to report other users who are making unacceptable posts or comments through the website or mobile app. Users can report another user through either the website or mobile app. When this happens, they will make an API call that will create a reporting object that has information on the reporter, the one being reported, and the reason for being reported, and save it in the database. These reporting objects can be accessed through the admin page.
