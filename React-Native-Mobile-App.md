@@ -5,10 +5,10 @@ This document will explain how the React Native mobile app works and how it is u
 The preferred IDE for developing the mobile app is WebStorm, which is free for students. It has extremely useful debugging tools that will help when working on the mobile app. You can download it [here](https://www.jetbrains.com/webstorm/).
 
 # Opening the mobile source code
-When opening the mobile source code, ensure you are opening the 'umigrate/mobile/src' folder instead of the top-level folder of the project. This will prevent any reference issues in your IDE/text-editor.
+When opening the mobile source code, ensure you are opening the 'umigrate/mobile/src/' folder instead of the top-level 'umigrate' folder of the project. This will prevent any reference issues in your IDE/text-editor.
 
 # Updating the node modules
-To update the node modules, run the command `npm i` in your terminal to install any new or updated node modules. Always run this command if a new package has been added to the package.json file.
+To update the node modules, run the command `npm i` in your terminal to install any new or updated node modules listed in the package.json file. Always run this command if a new package has been added to the package.json file so that you have the latest dependencies.
 
 # Running the mobile app
 To run the mobile app on your phone, run the command `npm start` in your terminal. This will create an expo server on your computer, and will generate a QR code shown in your terminal. Scan the QR code with the camera in the Expo Client app, and the app will be loaded onto your phone and will begin to run. Saving any changes to the source code while the expo server is running will cause the app to reload with the new changes.
