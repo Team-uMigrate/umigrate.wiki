@@ -9,7 +9,7 @@ In order to work on the uMigrate project, you will need to install the following
 4. Redis (optional): Used for web socket features of the API, but is not required to use the HTTP features of the API. You can find the Windows version to download [here](https://github.com/microsoftarchive/redis/releases) (please get the latest version, not pre-release). For MAC OS X, run the following command `brew install redis` in your terminal.
 
 # Clone the repo
-If you are using the terminal, navigate to the directory (folder) where you want to put the umigrate repo (use the `ls` command to see current directories you can enter and use the `cd DIRECTORY_NAME` command to enter directories). You can also create a directory with the `mkdir DIRECTORY_NAME` command. Once you have reached the directory, run the command `git clone https://github.com/Team-uMigrate/umigrate.git` in your terminal.
+If you are using the terminal, navigate to the directory (folder) where you want to put the umigrate repo (use the `ls` command to see current directories you can enter and use the `cd DIRECTORY_NAME` command to enter a directory). You can also create a directory with the `mkdir DIRECTORY_NAME` command. Once you have reached the directory, run the command `git clone https://github.com/Team-uMigrate/umigrate.git` in your terminal.
 
 # API Setup
 Once you have installed the appropriate version of python and the repo has been cloned to your local machine, follow these steps to configure the API.
