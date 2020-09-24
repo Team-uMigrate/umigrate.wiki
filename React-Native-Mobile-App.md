@@ -2,28 +2,38 @@
 This document will explain how the React Native mobile app works and how it is used in the uMigrate project. Please read and follow the instructions in the [Repo Setup](https://github.com/Team-uMigrate/umigrate/wiki/Repo-Setup) document before running any commands in this document.
 
 # Recommended IDE
-The preferred IDE for developing the mobile app is WebStorm, which is free for students. It has extremely useful debugging tools that will help when working on the mobile app. You can download it [here](https://www.jetbrains.com/webstorm/).
+The preferred IDE for developing the mobile app is WebStorm, which is free for students. It has extremely useful tools that will help when working on the mobile app, such as great debugging tools, automatic formatting with Prettier, Git and GitHub integration, and more. You can download it [here](https://www.jetbrains.com/webstorm/).
 
 # Opening the mobile source code
 When opening the mobile source code, ensure you are opening the 'umigrate/mobile/src/' folder instead of the top-level 'umigrate' folder of the project. This will prevent any reference issues in your IDE/text-editor.
 
-# Updating the node modules
-To update the node modules, run the command `npm i` in your terminal to install any new or updated node modules listed in the package.json file. Always run this command if a new package has been added to the package.json file so that you have the latest dependencies.
+# NPM commands
+## Install
+To install the node modules listed in package.json, run the command `npm i` or `npm install` in your terminal. Always run this command whenever there has been any changes to package.json.
 
-# Running the mobile app
-To run the mobile app on your phone, run the command `npm start` in your terminal. This will create an expo server on your computer, and will generate a QR code shown in your terminal. Scan the QR code with the camera in the Expo Client app, and the app will be loaded onto your phone and will begin to run. Saving any changes to the source code while the expo server is running will cause the app to reload with the new changes.
+## Start
+To run an Expo development server on your computer, run the command `npm start` in your terminal. This development server will build the javascript bundle that will be downloaded by your phone. To download the bundle, scan the QR code that appears on the server with the expo client app on your mobile device. Saving any changes to the code on your computer will cause the server to rebuild and will cause the expo client app to redownload and reload with the new changes.
 
-# Connecting the mobile app to the API
-When developing locally, you will have to use the API located at https://dev.umigrate.ca. This is the default base url that is used when the mobile app is running in development mode.
+## Test
+To run all the tests for the mobile app, run the command `npm test` in your terminal.
 
-# React-Native
-The following is a brief overview of different features of React-Native. For more information, check out https://reactnative.dev/docs/getting-started. To learn React-Native, check out https://www.linkedin.com/learning/learning-react-native?u=55034593.
+## Installing new dependencies
+To install new node modules for the mobile app, run the command `npm i DEPENDENCY_NAME -s` or `npm install DEPENDENCY_NAME -s` in your terminal. This will add the new module to package.json and will add it's dependencies to package-lock.json. To install a module as a dev-only dependencies, change `-s` to be `-D`.
+
+# React-Native tutorials
+For more information, check out https://reactnative.dev/docs/getting-started. To learn React-Native, check out https://www.linkedin.com/learning/learning-react-native?u=55034593.
+
+# Main folders
+Inside the umigrate/website/src/ folder, there are 4 more folders: components, contexts, navigators, and utils.
 
 ## Components
-All elements rendered on a react-native mobile app are called components. Components can either be classes, where they have a render() function that returns react elements, or functions, where they return react elements. Class-based components have the advantage of being able to manage the state of the component as well as have access to lifecycle methods, without the need for react hooks. Functional components on the other hand are much simpler and cleaner to look at. It is recommended that if a component needs to manage a decent amount of state or it requires access to lifecycle methods, or both, then it should be a class-based component. Other, it should be a functional component.
+The components/ folder is where all components that are not contexts or navigators are placed. Components are used to render the HTML that appears on the DOM. This includes pages, containers, headers, etc.
 
-## State
-State is the data stored within a component. This data is defined by the code and can be modified during runtime. Whenever the state of a component changes, the component is rerendered. The state is lost once the component dismounts.
+## Contexts
+The contexts/ folder is where all context and context provider components are placed. Contexts are used to handle state that is globally scoped (more specifically, scoped within the context provider component) and allows for many components to share state.
 
-## Props
-Props are pieces of information passed on by a component's parent. This data can be used by the component, but cannot be modified.
+## Navigators
+The navigators/ folder is where all navigator components are placed. These include tab navigators and screen navigators that will handle the navigation between multiple screens.
+
+## Utils
+The utils/ folder is where all utilities are placed. Utilities are not components and are used to help handle the logic that is used in other parts of the mobile app. The most noticeable utilility is endpoints.js, which handles the logic for making API calls the the umigrate API.

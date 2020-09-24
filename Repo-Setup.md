@@ -20,10 +20,10 @@ If you are using the terminal, navigate to the directory (folder) where you want
 
 ## Website
 1. Open the terminal of your choice and navigate to the 'umigrate/website/src/' folder.
-2. To install the node modules listed in the package.json, run the command `npm i` in your terminal.
+2. To install the node modules listed in the package.json, run the command `npm i` or `npm install` in your terminal.
 
 ## Mobile
 1. Open the terminal of your choice and navigate to the 'umigrate/mobile/src/' folder.
 2. Sign up for Expo.io [here](https://expo.io/signup) in order to get access to Expo servers for local testing.
-3. To install the expo-cli to your global version of node, run the command `npm i expo-cli -g` in your terminal.
-4. To install the node modules listed in the package.json, run the command `npm i` in your terminal.
+3. To install the expo-cli to your global version of node, run the command `npm i expo-cli -g` or `npm install expo-cli -g` in your terminal.
+4. To install the node modules listed in the package.json, run the command `npm i` or `npm install` in your terminal.
