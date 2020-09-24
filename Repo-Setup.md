@@ -11,17 +11,18 @@ In order to work on the uMigrate project, you will need to install the following
 # Clone the repo
 If you are using the terminal, navigate to the directory (folder) where you want to put the umigrate repo (use the `ls` command to see current directories you can enter and use the `cd DIRECTORY_NAME` command to enter a directory). You can also create a directory with the `mkdir DIRECTORY_NAME` command. Once you have reached the directory, run the command `git clone https://github.com/Team-uMigrate/umigrate.git` in your terminal.
 
-# API Setup
+# Setup
+## API
 1. Open the terminal of your choice and navigate to the 'umigrate/api/src/' folder.
 2. To create a python virtual environment that contains all of the packages needed to run the API, run the command `py -3.6 -m venv env` in your terminal if using Windows, or `python3.6 -m venv env` if using Linux or Mac. You can replace the '3.6' with '3.7' if you are using python 3.7.
 3. To activate the virtual environment on a Windows computer, run the command `.\env\Scripts\activate` in the Windows command prompt or `source env\Scripts\activate` in any Bash terminal. If you are on a Linux or Mac computer, run the command `source env\bin\activate` in your terminal. If successful, you will see the text '(env)' to the left of the command line in the terminal.
 4. To install all of the python packages specified in the requirements.txt to your virtual environment, run the command `pip install -r requirements.txt` in your terminal.
 
-# Website Setup
+## Website
 1. Open the terminal of your choice and navigate to the 'umigrate/website/src/' folder.
 2. To install the node modules listed in the package.json, run the command `npm i` in your terminal.
 
-# Mobile Setup
+## Mobile
 1. Open the terminal of your choice and navigate to the 'umigrate/mobile/src/' folder.
 2. Sign up for Expo.io [here](https://expo.io/signup) in order to get access to Expo servers for local testing.
 3. To install the expo-cli to your global version of node, run the command `npm i expo-cli -g` in your terminal.
