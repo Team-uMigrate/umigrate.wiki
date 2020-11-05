@@ -14,7 +14,7 @@ Whenever a user views an event or housing post that has a specific location and 
 * Low priority
 
 ## Viewing previous and current employment (Mobile and Website)
-On a user profile, we should give users the ability to checkout and share the jobs they've worked at and/or are currently working at. Also, users should be able to search for other users based on job types.
+On a user profile, we should give users the ability to checkout and share the jobs they've worked at and/or are currently working at.
 * Medium priority
 
 ## Video Calls (Mobile and Website)
