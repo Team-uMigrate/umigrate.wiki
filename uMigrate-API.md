@@ -86,5 +86,5 @@ To clear the data in the database, run the command `python manage.py flush`. Thi
 
 
 # Tutorials
-Django: https://www.linkedin.com/learning/learning-django-2?u=55034593
-Django rest framework: https://www.linkedin.com/learning/building-restful-web-apis-with-django?u=55034593
+Django: https://www.linkedin.com/learning/learning-django-2
+Django rest framework: https://www.linkedin.com/learning/building-restful-web-apis-with-django
