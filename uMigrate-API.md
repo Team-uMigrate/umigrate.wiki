@@ -1,5 +1,5 @@
 # Summary
-This guide is for setting up and using the uMigrate API on your local machine.
+This guide is for developing and using the uMigrate API.
 
 
 # Using the API
@@ -71,14 +71,14 @@ Follow the following steps to get the API running locally on your machine.
 1. Activate the virtual environment.
 2. Run the Postgres Docker Container.
 3. Run the Redis Docker Container.
-4. Run the command `python manage.py runserver`. The API should be running on port 8000. You can click the URL in the terminal to view the browsable API.
+4. Start the Django server by running the command `python manage.py runserver`. The API should be running on port 8000. You can click the URL in the terminal to view the browsable API.
 
 
 # Developing the API locally
 The following are some things to keep in mind when developing locally.
 
 ## Recommended editors
-The API team uses either Visual Studio Code (free) or PyCharm Professional (free for students). You can download Visual Studio Code [here](https://code.visualstudio.com/download). You can download PyCharm Professional [here](https://www.jetbrains.com/pycharm/download/#section=windows).
+The API team uses either Visual Studio Code (free) or PyCharm Professional (free for students). You can download Visual Studio Code [here](https://code.visualstudio.com/download). You can download PyCharm Professional [here](https://www.jetbrains.com/pycharm/download/).
 
 ## Opening the API project
 Always open the API project from the umigrate/api/src/ directory to avoid namespacing issues.
@@ -88,6 +88,9 @@ After modifying models in any models.py file, you need to create new migration f
 
 ## Clearing the database
 To clear the data in the database, run the command `python manage.py flush`. This command will not drop the database or the tables in the database.
+
+## Adding new packages
+To add new packages to the virtual env, add them to the requirements.txt file, then run the command `pip install -r requirements.txt`.
 
 
 # Tutorials
