@@ -53,9 +53,14 @@ Follow the following steps to get the API running locally on your machine.
 1. Activate the virtual environment.
 2. Update the packages by running the command `pip install -r requirements.txt`.
 
-## Run Postgres Docker Container 
+## Run Postgres Docker Container
+1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/api/src/ directory.
+2. Create a directory to store the Docker Contaner Volume by running the command `mkdir postgres-volume`.
+3. Run the Postgres Docker Container by running the command `docker run -d --name postgres-docker -p 5432:5432 -e POSTGRES_PASSWORD=postgres -v postgres-volume:/var/lib/postgresql/data postgres`.
 
 ## Run Redis Docker Container
+1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/api/src/ directory.
+2. Run the Redis Docker Container by running the command `docker run -d --name redis-docker -p 6379:6379 redis`.
 
 ## Update the database schema
 1. Run the Postgres Docker Container.
