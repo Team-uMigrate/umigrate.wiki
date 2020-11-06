@@ -48,6 +48,7 @@ Follow the following steps to get the API running locally on your machine.
 ## Activate the virtual environment
 1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/api/src/ directory.
 2. Activate the virtual environment by running the command `.\env\Scripts\activate` for Windows or `source env/bin/activate` for Mac or Linux. If using git bash on Windows, do `source env/Scripts/activate` instead. You will now see the text `(env)` on the current line in your terminal.
+3. If you want to deactivate the virtual environment, run the command `deactivate`.
 
 ## Update packages
 1. Activate the virtual environment.
@@ -55,8 +56,12 @@ Follow the following steps to get the API running locally on your machine.
 
 ## Run Postgres Docker Container
 1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/api/src/ directory.
-2. Create a directory to store the Docker Contaner Volume by running the command `mkdir postgres-volume`.
-3. Run the Postgres Docker Container by running the command `docker run -d --name postgres-docker -p 5432:5432 -e POSTGRES_PASSWORD=postgres -v postgres-volume:/var/lib/postgresql/data postgres`.
+2. Run the Postgres Docker Container by running the command `docker run -d --name postgres-docker -p 5432:5432 -e POSTGRES_PASSWORD=postgres postgres`.
+3. Enter the container by running the command `docker exec -it postgres-docker /bin/bash`.
+4. Enter the psql command-line by running the command `psql -U postgres`.
+5. Create the umigratedb database by running the command `CREATE DATABASE umigratedb;`
+6. If you want to exit psql, run the command `\q`.
+7. If you want to exit the container, run the command `exit`.
 
 ## Run Redis Docker Container
 1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/api/src/ directory.
