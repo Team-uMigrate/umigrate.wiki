@@ -45,6 +45,9 @@ Always open the app project from the umigrate/app/src/ directory to avoid namesp
 ## Adding new packages
 To add new packages, run the command `npm install -s PACKAGE_NAME`. If the package is a development-only dependency, run the command `npm install -D PACKAGE_NAME` instead.
 
+## Running tests
+To run all unit tests, run the command `npm test`. The test results will appear in the running terminal.
+
 
 # Tutorials
 Django: https://www.linkedin.com/learning/learning-django-2

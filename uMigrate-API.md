@@ -92,6 +92,9 @@ To clear the data in the database, run the command `python manage.py flush`. Thi
 ## Adding new packages
 To add new packages to the virtual env, add them to the requirements.txt file, then run the command `pip install -r requirements.txt`.
 
+## Running tests
+To run all unit tests, run the command `python manage.py test`. The test results will appear in the running terminal.
+
 
 # Tutorials
 Django: https://www.linkedin.com/learning/learning-django-2
