@@ -88,6 +88,7 @@ The API team uses either Visual Studio Code (free) or PyCharm Professional (free
 ## Visual Studio Code extensions
 Python Extension Pack: donjayamanne.python-extension-pack
 Docker: ms-azuretools.vscode-docker
+PostgreSQL: ckolkman.vscode-postgres
 
 ## Opening the API project
 Always open the API project from the umigrate/api/src/ directory to avoid namespacing issues.
