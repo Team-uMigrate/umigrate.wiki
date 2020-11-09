@@ -39,6 +39,9 @@ The following are some things to keep in mind when developing locally.
 ## Recommended editors
 The app team uses either Visual Studio Code (free) or WebStorm Professional (free for students). You can download Visual Studio Code [here](https://code.visualstudio.com/download). You can download PyCharm Professional [here](https://www.jetbrains.com/webstorm/download/).
 
+## Visual Studio Code extensions
+
+
 ## Opening the app project
 Always open the app project from the umigrate/app/src/ directory to avoid namespacing issues.
 
