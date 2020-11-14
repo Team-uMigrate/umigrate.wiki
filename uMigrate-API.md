@@ -87,6 +87,7 @@ The API team uses either Visual Studio Code (free) or PyCharm Professional (free
 
 ## Visual Studio Code extensions
 Python Extension Pack: donjayamanne.python-extension-pack
+Django Test Runner: pachwenko.django-test-runner
 Docker: ms-azuretools.vscode-docker
 PostgreSQL: ckolkman.vscode-postgres
 
