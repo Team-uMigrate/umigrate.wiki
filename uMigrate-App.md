@@ -53,5 +53,5 @@ To run all unit tests, run the command `npm test`. The test results will appear 
 
 
 # Tutorials
-Django: https://www.linkedin.com/learning/learning-django-2
-Django rest framework: https://www.linkedin.com/learning/building-restful-web-apis-with-django
+React: https://www.linkedin.com/learning/react-js-essential-training-3
+React Native: https://www.linkedin.com/learning/learning-react-native
