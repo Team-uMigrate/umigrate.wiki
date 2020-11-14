@@ -40,7 +40,14 @@ The following are some things to keep in mind when developing locally.
 The app team uses either Visual Studio Code (free) or WebStorm Professional (free for students). You can download Visual Studio Code [here](https://code.visualstudio.com/download). You can download PyCharm Professional [here](https://www.jetbrains.com/webstorm/download/).
 
 ## Visual Studio Code extensions
-
+Prettier - Code Formater: esbenp.prettier-vscode
+ESLint: dbaeumer.vscode-eslint
+React Native Tools: msjsdiag.vscode-react-native
+Visual Studio IntelliCode: visualstudioexptteam.vscodeintellicode
+JavaScript (ES6) code snippets: xabikos.javascriptsnippets
+npm: eg2.vscode-npm-script
+npm Intellisense: christian-kohler.npm-intellisense
+Path Intellisense: christian-kohler.path-intellisense
 
 ## Opening the app project
 Always open the app project from the umigrate/app/src/ directory to avoid namespacing issues.
