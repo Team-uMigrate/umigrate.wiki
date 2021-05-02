@@ -60,5 +60,5 @@ To run all unit tests, run the command `npm test`. The test results will appear 
 
 
 # Tutorials
-React: https://www.linkedin.com/learning/react-js-essential-training-3
+React: https://www.linkedin.com/learning/react-js-essential-training
 React Native: https://www.linkedin.com/learning/learning-react-native
