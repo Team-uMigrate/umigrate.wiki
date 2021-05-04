@@ -32,7 +32,7 @@ Follow the following steps to get the API running locally on your machine.
 
 ## Applications to install
 1. Git 2: Used for source control and integration with GitHub. Find the version to download for your OS [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
-2. Python 3.9: Used to run the API. Find the version to download for your OS [here](https://www.python.org/downloads/release/python-394/).
+2. Python 3.9: Used to run the API. Find the version to download for your OS [here](https://www.python.org/downloads/).
 3. Docker Desktop: Used to run the Redis in-memory data store and postgres database. Download the Windows version [here](https://hub.docker.com/editions/community/docker-ce-desktop-windows) or the Mac version [here](https://hub.docker.com/editions/community/docker-ce-desktop-mac). Check all checkboxes when installing. You will need to restart after installing. After restart, open Docker Desktop and it may ask you to install WSL 2. Follow the instructions to install WSL 2. You will need to restart after installing WSL 2. There is no Docker Desktop for Linux, but you can download the Docker Engine for Ubuntu Linux [here](https://docs.docker.com/engine/install/ubuntu/).
 
 ## Clone the repo
