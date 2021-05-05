@@ -18,17 +18,17 @@ Follow the following steps to get the App running locally on your machine.
 2. Clone the repo by running the command `git clone https://github.com/Team-uMigrate/umigrate.git`.
 
 ## Setup
-1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/mobile/src/ directory.
+1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/app/src/ directory.
 2. Install the Expo CLI globally by running the command `npm install expo-cli -g`.
 3. Sign up for expo [here](https://expo.io/signup).
 4. Log into Expo through your terminal by running the command `expo login -u USERNAME_OR_EMAIL -p PASSWORD`
 
 ## Update packages
-1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/mobile/src/ directory.
+1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/app/src/ directory.
 2. Update the packages by running the command `npm install`.
 
 ## Run the mobile app
-1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/mobile/src/ directory.
+1. In the terminal of your choice, navigate to the umigrate project, then navigate to the umigrate/app/src/ directory.
 2. Start the Expo server by running the command `npm start`. The server will open a new tab in your browser.
 3. Open the Expo Client on your phone and scan the QR code displayed in the browser or terminal. The uMigrate app will open on your phone through Expo.
 
