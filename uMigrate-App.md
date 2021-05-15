@@ -37,7 +37,7 @@ Follow the following steps to get the App running locally on your machine.
 The following are some things to keep in mind when developing locally.
 
 ## Recommended editors
-The app team uses either Visual Studio Code (free) or WebStorm Professional (free for students). You can download Visual Studio Code [here](https://code.visualstudio.com/download). You can download PyCharm Professional [here](https://www.jetbrains.com/webstorm/download/).
+The app team uses either Visual Studio Code (free) or WebStorm Professional (free for students). You can download Visual Studio Code [here](https://code.visualstudio.com/download). You can download WebStorm [here](https://www.jetbrains.com/webstorm/download/).
 
 ## Visual Studio Code extensions
 Prettier - Code Formater: esbenp.prettier-vscode
