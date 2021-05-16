@@ -107,7 +107,7 @@ To add new packages to the virtual env, add them to the requirements.txt file, t
 To run all unit tests, run the command `python manage.py test`. The test results will appear in the running terminal.
 
 ## Formatting
-To format all files, run the command `black --exclude env ..\src`.
+To format all files, run the command `black --exclude env ..\src` on windows or `black --exclude env ../src` on unix.
 
 
 # Tutorials
