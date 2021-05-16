@@ -106,6 +106,9 @@ To add new packages to the virtual env, add them to the requirements.txt file, t
 ## Running tests
 To run all unit tests, run the command `python manage.py test`. The test results will appear in the running terminal.
 
+## Formatting
+To format all files, run the command `black --exclude env ..\src`.
+
 
 # Tutorials
 Django: https://www.linkedin.com/learning/learning-django-2
