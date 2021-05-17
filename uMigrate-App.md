@@ -58,6 +58,9 @@ To add new packages, run the command `npm install -s PACKAGE_NAME`. If the packa
 ## Running tests
 To run all unit tests, run the command `npm test`. The test results will appear in the running terminal.
 
+## Formatting
+To format all files, run the command `npm run format:unix`.
+
 
 # Tutorials
 React: https://www.linkedin.com/learning/react-js-essential-training
