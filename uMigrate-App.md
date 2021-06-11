@@ -2,7 +2,7 @@
 This guide is for setting up and using the uMigrate app.
 
 # Using the app
-Comming soon!
+Coming soon!
 
 
 # Running the app locally.
