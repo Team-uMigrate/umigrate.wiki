@@ -114,7 +114,7 @@ To run rq,
 1) On the local env, run `export SCHEDULER_QUEUE="local_default"`
    On the dev env, run `export SCHEDULER_QUEUE="dev_default"`
 2) Run `python manage.py rqscheduler --interval 1 --queue $SCHEDULER_QUEUE`
-3) Open a new terminal and run `python manage.py $SCHEDULER_QUEUE` 
+3) Open a new terminal and run `python manage.py rqworker $SCHEDULER_QUEUE` 
 4) **Note: these should be running in the background while you are running `python manage.py runserver` if you want to use scheduler**
 
 # Tutorials
