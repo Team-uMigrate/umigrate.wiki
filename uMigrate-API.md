@@ -109,6 +109,13 @@ To run all unit tests, run the command `python manage.py test`. The test results
 ## Formatting
 To format all files, run the command `black --exclude env ..\src` on windows or `black --exclude env ../src` on unix.
 
+## Running RQ for background processing
+To run rq, 
+1) On the local env, run `export SCHEDULER_QUEUE="local_default"`
+   On the dev env, run `export SCHEDULER_QUEUE="dev_default"`
+2) Run `python manage.py rqscheduler --interval 1 --queue $SCHEDULER_QUEUE`
+3) Open a new terminal and run `python manage.py $SCHEDULER_QUEUE` 
+4) **Note: these should be running in the background while you are running `python manage.py runserver` if you want to use scheduler**
 
 # Tutorials
 Django: https://www.linkedin.com/learning/learning-django-2
