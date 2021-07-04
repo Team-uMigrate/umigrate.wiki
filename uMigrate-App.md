@@ -10,7 +10,7 @@ Follow the following steps to get the App running locally on your machine.
 
 ## Applications to install
 1. Git 2: Used for source control and integration with GitHub. Find the version to download for your OS [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
-2. Node 14: Used to run the Expo server. Find the version to download for your OS [here](https://nodejs.org/download/release/v14.16.1/).
+2. Node 14.16: Used to run the Expo server. Find the version to download for your OS [here](https://nodejs.org/download/release/v14.16.1/).
 3. Expo Client: Used to run the mobile app on your phone. Download it from the App Store [here](https://apps.apple.com/ca/app/expo-client/id982107779) or Play Store [here](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=en_CA&gl=US).
 
 ## Clone the repo
